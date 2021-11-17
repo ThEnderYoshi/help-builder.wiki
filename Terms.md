@@ -1,3 +1,5 @@
+## What are terms?
+
 Terms are the individual blocks that compose the help string. For instance, in the following code:
 ```python
 [
@@ -8,7 +10,7 @@ Terms are the individual blocks that compose the help string. For instance, in t
 We can find one `plain` and one `rule` term. \
 We place terms inside `build({"terms": <terms>})`.
 
-## Terms
+## List of terms
 Here follow the different types of terms.
 
 * Plain text - `["plain", <text:str>]` \
